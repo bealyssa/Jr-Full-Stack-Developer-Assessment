@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-white text-gray-600 font-sans;
+  }
+
+  h1,
+  h2 {
+    @apply font-medium text-gray-900;
+  }
+
+  h1 {
+    @apply text-4xl -tracking-wider mb-2.5;
+  }
+
+  h2 {
+    @apply text-lg;
+  }
+
+  p {
+    @apply m-0;
+  }
+
+  #root {
+    @apply max-w-3xl mx-auto min-h-screen flex flex-col box-border border-l border-r border-gray-200;
+  }
+}
+
+/* Sonner Toast Styles */
+:root {
+  --sonner-toast-background: rgb(255, 255, 255);
+  --sonner-toast-border: rgb(226, 232, 240);
+  --sonner-toast-text: rgb(15, 23, 42);
+  --sonner-toast-close-button-background: rgb(226, 232, 240);
+}
+
+.sonner-toast {
+  border-radius: 0.875rem;
+  border-width: 2px;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+}
+
+.sonner-success {
+  background: linear-gradient(to bottom right, rgb(240, 253, 250), rgb(255, 255, 255));
+  border-color: rgb(167, 243, 208);
+}
+
+.sonner-success .sonner-toast-text {
+  color: rgb(5, 150, 105);
+  font-weight: 600;
+}
+
+.sonner-error {
+  background: linear-gradient(to bottom right, rgb(254, 242, 242), rgb(255, 255, 255));
+  border-color: rgb(252, 165, 165);
+}
+
+.sonner-error .sonner-toast-text {
+  color: rgb(220, 38, 38);
+  font-weight: 600;
+}
